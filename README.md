@@ -4,7 +4,7 @@
 
 A small web product that answers one business question: **which customers are about to leave, why, and what should we do?**
 
-**Live demo:** [retention-copilot-production.up.railway.app](https://retention-copilot-production.up.railway.app/) (free tier: sleeps when idle, so the first load can take a few seconds; LLM off, data resets on restart).
+**Live demo:** [mostafaabdo2003ai-retention-copilot-live.static.hf.space](https://mostafaabdo2003ai-retention-copilot-live.static.hf.space/) - the app runs entirely in your browser (Python via WebAssembly), so nothing is uploaded and no server is needed. The churn model is trained on the bundled public sample when the page starts.
 
 **Demo:** [Screenshot walkthrough on Hugging Face Spaces](https://huggingface.co/spaces/mostafaabdo2003ai/retention-copilot-walkthrough) (screenshots of the real app on the sample data, not a live app; run it yourself with the steps below).
 
